@@ -13,4 +13,4 @@ Il link di download è il seguente: https://t.me/joinchat/AAAAAFYbFoawBar1qr7h7w
 
 Ecco anche un link diretto al file rar con tutti i video su Google Drive: https://drive.google.com/open?id=1pPgIfvOBplhWrZLS0bxexoOStrmoaOko
 
-Per contribuire invece vi invitiamo a uploadare i video che magari avete salvato su: 
+Per contribuire invece vi invitiamo a uploadare i video che magari avete salvato su: http://tiny.cc/ihtznz
